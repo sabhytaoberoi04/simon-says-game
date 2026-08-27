@@ -1,0 +1,40 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 400px;
+    margin: 30px auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.box {
+    height: 150px;
+    width: 150px;
+    border: 5px solid black;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+.red {
+    background-color: #d95980;
+}
+
+.yellow {
+    background-color: #f99b45;
+}
+
+.green {
+    background-color: #63aac0;
+}
+
+.blue {
+    background-color: #819ff9;
+}
+
+.flash {
+    background-color: white;
+}
